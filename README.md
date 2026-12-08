@@ -10,6 +10,12 @@
   <a href="https://rugerdiv.github.io/glass-launcher/">Glass Launcher film</a>
 </p>
 
+## Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,nodejs,go,java,html,git,github&perline=8" alt="Python, JavaScript, Node.js, Go, Java, HTML, Git, and GitHub logos" width="400">
+</p>
+
 ## Selected work
 
 <table>
@@ -47,12 +53,6 @@
     </tr>
   </tbody>
 </table>
-
-## Toolkit
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,go,java,html,git,github&perline=8" alt="Python, JavaScript, Node.js, Go, Java, HTML, Git, and GitHub logos" width="400">
-</p>
 
 ## Exploring
 
