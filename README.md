@@ -1,25 +1,63 @@
-<div align="center">
-  <h1>Hi, I'm Ruger Flores</h1>
-  <p>Self-taught developer · STEM student · Philippines</p>
-  <p>I build practical apps, browser tools, and automation experiments.</p>
-  <p><a href="https://webnirugerto.netlify.app/">Portfolio</a> · <a href="https://github.com/RugerDiv">GitHub projects</a></p>
-</div>
+<p align="center">
+  <img src="./profile-banner.svg" alt="Ruger Flores, self-taught developer and STEM student in the Philippines" width="100%">
+</p>
 
-## Tech I use
+<p align="center">
+  I build practical web tools, cross-platform utilities, and automation experiments.
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,go,java,html,git,github&perline=8" alt="Python, JavaScript, Node.js, Go, Java, HTML, Git, and GitHub logos">
-</div>
+<p align="center">
+  <a href="https://webnirugerto.netlify.app/">Portfolio</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/RugerDiv?tab=repositories">All projects</a>
+  &nbsp; / &nbsp;
+  <a href="https://rugerdiv.github.io/glass-launcher/">Glass Launcher film</a>
+</p>
 
-## Featured projects
+## Selected work
 
-- **[Glass Launcher](https://github.com/RugerDiv/glass-launcher)** — A reversible Android TV launcher for apps, inputs, themes, and video wallpapers. [Watch the ad](https://rugerdiv.github.io/glass-launcher/).
-- **[North Tools Loader](https://github.com/RugerDiv/north-tools-loader)** — A cross-platform Python client for verifying signed software releases.
-- **[FileSqueeze Studio](https://github.com/RugerDiv/filesqueeze-studio)** — Browser-based compression for documents and images.
-- **[MediaSqueeze Studio](https://github.com/RugerDiv/mediasqueeze-studio)** — Browser-based audio and video tools using FFmpeg WebAssembly.
-- **[Software Agents](https://github.com/RugerDiv/software-agents)** — Reusable agent profiles for planning, coding, review, and testing.
-- **[Portfolio](https://github.com/RugerDiv/portfolio)** — My project collection and contact page.
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/glass-launcher">Glass Launcher</a></h3>
+        <p>A reversible Android TV launcher for apps, inputs, themes, and video wallpapers.</p>
+        <p><a href="https://rugerdiv.github.io/glass-launcher/">Watch the launch film</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/north-tools-loader">North Tools Loader</a></h3>
+        <p>A cross-platform Python client for verifying signed software releases.</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/filesqueeze-studio">FileSqueeze Studio</a></h3>
+        <p>Compress documents and images right in the browser.</p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/mediasqueeze-studio">MediaSqueeze Studio</a></h3>
+        <p>Browser-based audio and video tools powered by FFmpeg WebAssembly.</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/software-agents">Software Agents</a></h3>
+        <p>Reusable agent profiles for planning, coding, review, and testing.</p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/portfolio">Portfolio</a></h3>
+        <p>A visual home for my projects and contact links.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-## Currently exploring
+## Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,nodejs,go,java,html,git,github&perline=8" alt="Python, JavaScript, Node.js, Go, Java, HTML, Git, and GitHub logos" width="400">
+</p>
+
+## Exploring
 
 AI, automation, and better ways to build useful software.
