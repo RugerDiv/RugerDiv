@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  I build practical web tools, cross-platform utilities, and automation experiments.
-</p>
-
-<p align="center">
   <a href="https://webnirugerto.netlify.app/">Portfolio</a>
   &nbsp; / &nbsp;
   <a href="https://github.com/RugerDiv?tab=repositories">All projects</a>
