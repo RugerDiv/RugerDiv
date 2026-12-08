@@ -10,11 +10,45 @@
   <a href="https://rugerdiv.github.io/glass-launcher/">Glass Launcher film</a>
 </p>
 
-## Toolkit
+## My stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,go,java,html,git,github&perline=8" alt="Python, JavaScript, Node.js, Go, Java, HTML, Git, and GitHub logos" width="400">
-</p>
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>Languages, markup &amp; runtime</h3>
+        <p><img src="https://skillicons.dev/icons?i=python,js,go,java,html,css,bash,nodejs&perline=8&theme=dark" alt="Python, JavaScript, Go, Java, HTML, CSS, Bash, and Node.js"></p>
+        <p><sub>Markdown · YAML</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>Web &amp; creative</h3>
+        <p><img src="https://skillicons.dev/icons?i=tailwind,threejs,flask&perline=3&theme=dark" alt="Tailwind CSS, Three.js, and Flask"></p>
+        <p><sub>Tone.js · Lucide · Requests · Google Fonts</sub></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>Android development</h3>
+        <p><sub>Android SDK · Android TV · Gradle</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>Media &amp; documents</h3>
+        <p><sub>FFmpeg WebAssembly · PDF.js · pdf-lib · JSZip</sub></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>Version control &amp; hosting</h3>
+        <p><img src="https://skillicons.dev/icons?i=git,github,netlify&perline=3&theme=dark" alt="Git, GitHub, and Netlify"></p>
+        <p><sub>GitHub Pages</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>Project APIs</h3>
+        <p><sub>OpenStreetMap · iTunes Search API · Microlink · Thum.io · ProxyScrape · AllOrigins · ipify · httpbin · Google · ip-api</sub></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Selected work
 
