@@ -1,93 +1,107 @@
-<p align="center">
-  <img src="./profile-banner.svg" alt="Ruger Flores, self-taught developer and STEM student in the Philippines" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://webnirugerto.netlify.app/">Portfolio</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/RugerDiv?tab=repositories">All projects</a>
-  &nbsp; / &nbsp;
-  <a href="https://rugerdiv.github.io/glass-launcher/">Glass Launcher film</a>
-</p>
+<img src="./profile-banner.svg" alt="Ruger Flores — Black Hole Player, native Rust/Swift/Android apps, and browser studios" width="100%">
 
-## My stack
+<br><br>
+
+[![Black Hole Player](https://img.shields.io/badge/Black_Hole_Player-Live-ff453a?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-webnirugerto-f5f5f7?style=for-the-badge&labelColor=09070a)](https://webnirugerto.netlify.app/)
+[![Glass Launcher Film](https://img.shields.io/badge/Glass_Launcher-Android_TV-ff6b63?style=for-the-badge&labelColor=09070a)](https://rugerdiv.github.io/glass-launcher/)
+[![Repositories](https://img.shields.io/badge/Repositories-Browse_All-27272a?style=for-the-badge&labelColor=09070a)](https://github.com/RugerDiv?tab=repositories)
+
+</div>
+
+---
+
+I build cross-platform software with an emphasis on Liquid Glass UI, low-memory runtime footprints, cryptographic verification, and local-first browser tools from Laguna, Philippines.
+
+## Flagship Release
 
 <table>
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Languages, markup &amp; runtime</h3>
-        <p><img src="https://skillicons.dev/icons?i=python,js,go,java,html,css,bash,nodejs&perline=8&theme=dark" alt="Python, JavaScript, Go, Java, HTML, CSS, Bash, and Node.js"></p>
-        <p><sub>Markdown · YAML</sub></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Web &amp; creative</h3>
-        <p><img src="https://skillicons.dev/icons?i=tailwind,threejs,flask&perline=3&theme=dark" alt="Tailwind CSS, Three.js, and Flask"></p>
-        <p><sub>Tone.js · Lucide · Requests · Google Fonts</sub></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Android development</h3>
-        <p><sub>Android SDK · Android TV · Gradle</sub></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Media &amp; documents</h3>
-        <p><sub>FFmpeg WebAssembly · PDF.js · pdf-lib · JSZip</sub></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Version control &amp; hosting</h3>
-        <p><img src="https://skillicons.dev/icons?i=git,github,netlify&perline=3&theme=dark" alt="Git, GitHub, and Netlify"></p>
-        <p><sub>GitHub Pages</sub></p>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Project APIs</h3>
-        <p><sub>OpenStreetMap · iTunes Search API · Microlink · Thum.io · ProxyScrape · AllOrigins · ipify · httpbin · Google · ip-api</sub></p>
-      </td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="100%">
+      <h3><a href="https://blackholeplayer.netlify.app/">Black Hole Player</a> — Web / PWA · Windows (Rust/Tauri) · Android (NDK) · iOS (Swift + Rust)</h3>
+      <p>Spatial music player with kinetic synced lyrics, offline IndexedDB vault, customizable Liquid Glass UI, and Ed25519 lease verification across every platform. All client shells share a live Cloudflare Workers app and D1 backend.</p>
+      <p>
+        <a href="https://blackholeplayer.netlify.app/">Website &amp; Downloads</a> ·
+        <a href="https://github.com/RugerDiv/BlackHolePlayer">Release Hub Repo</a> ·
+        <a href="https://blackholeplayer.netlify.app/app/">Launch Web App</a> ·
+        <a href="https://blackholeplayer.netlify.app/altstore.json">SideStore / AltStore Source</a>
+      </p>
+    </td>
+  </tr>
 </table>
 
-## Selected work
+## Selected Projects
 
 <table>
   <tbody>
     <tr>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/glass-launcher">Glass Launcher</a></h3>
-        <p>A reversible Android TV launcher for apps, inputs, themes, and video wallpapers.</p>
-        <p><a href="https://rugerdiv.github.io/glass-launcher/">Watch the launch film</a></p>
+        <p>Reversible Android TV launcher with dynamic HDMI/app rails, Frosted/Clear/Blur glass themes, looping video wallpapers, and an ADB local uploader.</p>
+        <p><sub>Java · Android TV SDK · Python</sub> · <a href="https://rugerdiv.github.io/glass-launcher/">Watch Promo</a></p>
       </td>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/north-tools-loader">North Tools Loader</a></h3>
-        <p>A cross-platform Python client for verifying signed software releases.</p>
+        <p>Cross-platform Python release client verifying Ed25519 signatures, SHA-256 checksums, pinned package hashes, and anti-rollback versions.</p>
+        <p><sub>Python · Ed25519 · SHA-256 · Flask</sub></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/filesqueeze-studio">FileSqueeze Studio</a></h3>
-        <p>Compress documents and images right in the browser.</p>
+        <p>Client-side workspace for compressing PDFs, DOCX, PPTX, and raster images without uploads while keeping OpenXML relationships valid.</p>
+        <p><sub>JavaScript · PDF.js · pdf-lib · JSZip</sub> · <a href="https://file-squeezer-studio.netlify.app/">Live App</a></p>
       </td>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/mediasqueeze-studio">MediaSqueeze Studio</a></h3>
-        <p>Browser-based audio and video tools powered by FFmpeg WebAssembly.</p>
+        <p>Browser video and audio compression, trimming, GIF export, and PNG frame extraction powered by FFmpeg WebAssembly.</p>
+        <p><sub>JavaScript · FFmpeg WebAssembly · Tailwind CSS</sub></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/RugerDiv/software-agents">Software Agents</a></h3>
-        <p>Reusable agent profiles for planning, coding, review, and testing.</p>
+        <h3><a href="https://github.com/RugerDiv/claude-dashboard-theme">Claude Dashboard Theme</a></h3>
+        <p>Twenty selectable dark themes with CSS custom properties, typography controls, and local font support for Claude dashboard UIs.</p>
+        <p><sub>CSS Variables · Vanilla JS · Accessibility</sub></p>
       </td>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/RugerDiv/portfolio">Portfolio</a></h3>
-        <p>A visual home for my projects and contact links.</p>
+        <h3><a href="https://github.com/RugerDiv/webpeek">WebPeek Studio</a></h3>
+        <p>Inspect unfamiliar URLs safely via remote screenshots with IndexedDB caching and automatic provider fallback.</p>
+        <p><sub>JavaScript · IndexedDB · Microlink · Thum.io</sub> · <a href="https://webpeek.netlify.app/">Live App</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/portfolio">Personal Portfolio</a></h3>
+        <p>Three.js WebGL interactive portfolio in Black Hole Liquid Glass featuring live studios, infrastructure notes, and WebAudio.</p>
+        <p><sub>Three.js · WebGL · Tone.js · JavaScript</sub> · <a href="https://webnirugerto.netlify.app/">Live Site</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/website-screenshot-tool">Screenshot</a> · <a href="https://github.com/RugerDiv/proxy-checker">Proxy</a> · <a href="https://github.com/RugerDiv/sms-sender">SMS Demos</a></h3>
+        <p>Unified Black Hole Liquid Glass single-file utilities and educational interface demos built for zero-backend static hosting.</p>
+        <p><sub>HTML5 · Tailwind CSS · Liquid Glass UI</sub></p>
       </td>
     </tr>
   </tbody>
 </table>
 
-## Exploring
+## Core Stack
 
-AI, automation, and better ways to build useful software.
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>Languages &amp; Native Cores</h3>
+        <p><img src="https://skillicons.dev/icons?i=rust,swift,python,js,java,go,bash&perline=7&theme=dark" alt="Rust, Swift, Python, JavaScript, Java, Go, Bash"></p>
+        <p><sub>Tauri 2 · WebAssembly · Android NDK · Gradle</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>Edge, Web &amp; Media</h3>
+        <p><img src="https://skillicons.dev/icons?i=cloudflare,sqlite,threejs,tailwind,flask,netlify,git&perline=7&theme=dark" alt="Cloudflare, SQLite, Three.js, Tailwind CSS, Flask, Netlify, Git"></p>
+        <p><sub>Cloudflare Workers · D1 · FFmpeg WASM · Ed25519 · Argon2id</sub></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
