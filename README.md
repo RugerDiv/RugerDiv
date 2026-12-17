@@ -75,13 +75,25 @@ I build cross-platform software with an emphasis on Liquid Glass UI, low-memory 
     <tr>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/portfolio">Personal Portfolio</a></h3>
-        <p>Three.js WebGL interactive portfolio in Black Hole Liquid Glass featuring live studios, infrastructure notes, and WebAudio.</p>
+        <p>Three.js WebGL interactive portfolio featuring live browser studios, system notes, and WebAudio.</p>
         <p><sub>Three.js · WebGL · Tone.js · JavaScript</sub> · <a href="https://webnirugerto.netlify.app/">Live Site</a></p>
       </td>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/RugerDiv/website-screenshot-tool">Screenshot</a> · <a href="https://github.com/RugerDiv/proxy-checker">Proxy</a> · <a href="https://github.com/RugerDiv/sms-sender">SMS Demos</a></h3>
-        <p>Unified Black Hole Liquid Glass single-file utilities and educational interface demos built for zero-backend static hosting.</p>
-        <p><sub>HTML5 · Tailwind CSS · Liquid Glass UI</sub></p>
+        <h3><a href="https://github.com/RugerDiv/website-screenshot-tool">Website Screenshot Tool</a></h3>
+        <p>Fetch and download remote webpage screenshots via Microlink and Thum.io without opening target links directly.</p>
+        <p><sub>JavaScript · Microlink · Thum.io · Tailwind CSS</sub></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/proxy-checker">Proxy Checker Suite</a></h3>
+        <p>Async browser proxy-list workbench with file uploads, live stat counters, sortable results, and export.</p>
+        <p><sub>JavaScript · Async · localStorage · Tailwind CSS</sub></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/RugerDiv/sms-sender">SMS Sender Demo</a></h3>
+        <p>Static SMS composer prototype exploring character limits, local contacts, scheduling modals, and Tone.js cues.</p>
+        <p><sub>JavaScript · Tone.js · localStorage · Tailwind CSS</sub></p>
       </td>
     </tr>
   </tbody>
