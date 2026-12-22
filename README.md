@@ -4,10 +4,10 @@
 
 <br><br>
 
-[![Black Hole Player](https://img.shields.io/badge/Black_Hole_Player-Live-ff453a?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.pages.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-webnirugerto-f5f5f7?style=for-the-badge&labelColor=09070a)](https://webnirugerto.netlify.app/)
-[![Glass Launcher Film](https://img.shields.io/badge/Glass_Launcher-Android_TV-ff6b63?style=for-the-badge&labelColor=09070a)](https://rugerdiv.github.io/glass-launcher/)
-[![Repositories](https://img.shields.io/badge/Repositories-Browse_All-27272a?style=for-the-badge&labelColor=09070a)](https://github.com/RugerDiv?tab=repositories)
+[![Website](https://img.shields.io/badge/Website-ff453a?style=for-the-badge&logo=safari&logoColor=white)](https://webnirugerto.netlify.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mzverose/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blackholeplayer)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/RugerDiv)
 
 </div>
 
