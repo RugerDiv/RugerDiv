@@ -75,7 +75,7 @@ I build cross-platform software with an emphasis on Liquid Glass UI, low-memory 
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3><a href="https://github.com/RugerDiv/portfolio">Personal Portfolio</a></h3>
+        <h3>Personal Portfolio</h3>
         <p>Three.js WebGL interactive portfolio featuring live browser studios, system notes, and WebAudio.</p>
         <p><sub>Three.js · WebGL · Tone.js · JavaScript</sub> · <a href="https://webnirugerto.netlify.app/">Live Site</a></p>
       </td>
@@ -86,11 +86,6 @@ I build cross-platform software with an emphasis on Liquid Glass UI, low-memory 
       </td>
     </tr>
     <tr>
-      <td width="50%" valign="top">
-        <h3><a href="https://github.com/RugerDiv/proxy-checker">Proxy Checker Suite</a></h3>
-        <p>Async browser proxy-list workbench with file uploads, live stat counters, sortable results, and export.</p>
-        <p><sub>JavaScript · Async · localStorage · Tailwind CSS</sub></p>
-      </td>
       <td width="50%" valign="top">
         <h3><a href="https://github.com/RugerDiv/sms-sender">SMS Sender Demo</a></h3>
         <p>Static SMS composer prototype exploring character limits, local contacts, scheduling modals, and Tone.js cues.</p>
