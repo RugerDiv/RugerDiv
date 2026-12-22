@@ -4,7 +4,7 @@
 
 <br><br>
 
-[![Black Hole Player](https://img.shields.io/badge/Black_Hole_Player-Live-ff453a?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/)
+[![Black Hole Player](https://img.shields.io/badge/Black_Hole_Player-Live-ff453a?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.pages.dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-webnirugerto-f5f5f7?style=for-the-badge&labelColor=09070a)](https://webnirugerto.netlify.app/)
 [![Glass Launcher Film](https://img.shields.io/badge/Glass_Launcher-Android_TV-ff6b63?style=for-the-badge&labelColor=09070a)](https://rugerdiv.github.io/glass-launcher/)
 [![Repositories](https://img.shields.io/badge/Repositories-Browse_All-27272a?style=for-the-badge&labelColor=09070a)](https://github.com/RugerDiv?tab=repositories)
@@ -20,13 +20,13 @@ I build cross-platform software with an emphasis on Liquid Glass UI, low-memory 
 <table>
   <tr>
     <td width="100%">
-      <h3><a href="https://blackholeplayer.netlify.app/">Black Hole Player</a> — Web / PWA · Windows (Rust/Tauri) · Android (NDK) · iOS (Swift + Rust)</h3>
-      <p>Spatial music player with kinetic synced lyrics, offline IndexedDB vault, customizable Liquid Glass UI, and Ed25519 lease verification across every platform. All client shells share a live Cloudflare Workers app and D1 backend.</p>
+      <h3><a href="https://blackholeplayer.pages.dev/">Black Hole Player</a> — Web / PWA · Windows and Linux (Rust/Tauri) · iOS (Swift + Rust) · Android coming soon</h3>
+      <p>Spatial music player with kinetic synced lyrics, offline IndexedDB vault, customizable Liquid Glass UI, and Ed25519 lease verification. New on iPhone: a redesigned layout with seven downloadable themes and share cards. The app shells load one live web app backed by Cloudflare Workers.</p>
       <p>
-        <a href="https://blackholeplayer.netlify.app/">Website &amp; Downloads</a> ·
+        <a href="https://blackholeplayer.pages.dev/">Website &amp; Downloads</a> ·
         <a href="https://github.com/RugerDiv/BlackHolePlayer">Release Hub Repo</a> ·
-        <a href="https://blackholeplayer.netlify.app/app/">Launch Web App</a> ·
-        <a href="https://blackholeplayer.netlify.app/altstore.json">SideStore / AltStore Source</a>
+        <a href="https://blackholeplayer-app.pages.dev/">Launch Web App</a> ·
+        <a href="https://blackholeplayer-app.pages.dev/updates/altstore.json">SideStore / AltStore Source</a>
       </p>
     </td>
   </tr>
