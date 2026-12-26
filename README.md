@@ -20,14 +20,14 @@ I build cross-platform software with an emphasis on Liquid Glass UI, low-memory 
 <table>
   <tr>
     <td width="100%">
-      <h3><a href="https://blackholeplayer.pages.dev/">Black Hole Player</a> — Web / PWA · Windows and Linux (Rust/Tauri) · iOS (Swift + Rust) · Android coming soon</h3>
-      <p>Spatial music player with kinetic synced lyrics, offline IndexedDB vault, customizable Liquid Glass UI, and Ed25519 lease verification. New on iPhone: a redesigned layout with seven downloadable themes and share cards. The app shells load one live web app backed by Cloudflare Workers.</p>
+      <h3><a href="https://blackholeplayer.pages.dev/">Black Hole Player</a> — Web / PWA · Windows v1.3.26 &amp; Linux v1.3.25 (Rust/Tauri) · Android v1.4.7 · iOS v1.1.4 (Swift + Rust)</h3>
+      <p>Spatial music player with kinetic synced lyrics, offline IndexedDB vault, customizable Liquid Glass UI, and Ed25519 lease verification. Free activation via <a href="https://t.me/blackholeplayer_check_bot">@blackholeplayer_check_bot</a> on Telegram (never asks for passwords). The app shells load one live web app backed by Cloudflare Workers.</p>
       <p>
         <a href="https://blackholeplayer.pages.dev/">Website &amp; Downloads</a> ·
+        <a href="https://blackholeplayer.pages.dev/security">Security &amp; Checksums</a> ·
         <a href="https://github.com/RugerDiv/BlackHolePlayer">Release Hub Repo</a> ·
-        <a href="https://github.com/RugerDiv/BlackHolePlayer/releases/latest">Latest Release</a> ·
         <a href="https://blackholeplayer-app.pages.dev/">Launch Web App</a> ·
-        <a href="https://blackholeplayer-app.pages.dev/updates/altstore.json">SideStore / AltStore Source</a>
+        <a href="https://blackholeplayer.pages.dev/altstore.json">SideStore / AltStore Source</a>
       </p>
     </td>
   </tr>
